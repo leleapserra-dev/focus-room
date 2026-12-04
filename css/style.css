@@ -1,0 +1,42 @@
+:root {
+  --bg: #15161c;
+  --text: #ecebf3;
+}
+
+:root[data-theme="light"] {
+  --bg: #f5f1ea;
+  --text: #2b2a33;
+}
+
+
+
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: grid;
+    place-items: center;
+    background: var(--bg);
+color: var(--text);
+    font-family: system-ui, sans-serif;
+}
+
+.room{
+    text-align: center;
+}
+
+.clock{
+    margin: 24px 0;
+    font-size: 4rem;
+    font-weight: 300;
+}
+
+button {
+    padding: 10px 18px;
+    font-size: 1rem;
+    color: inherit;
+    background: transparent;
+    border: 1px solid #555;
+    border-radius: 999px;
+    cursor: pointer;
+}
