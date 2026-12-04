@@ -2,8 +2,6 @@
 
 Focus Room é uma página web minimalista para criar um ambiente calmo e focado, ideal para estudar, trabalhar ou relaxar. Ela tem um relógio, música lo-fi de fundo, tema claro/escuro e troca de idioma.
 
-🔗 **Acesse o projeto:** https://SEU-USUARIO.github.io/focus-room/
-
 ## Funcionalidades
 
 - 🕒 **Relógio:** mostra a hora atual, atualizada a cada segundo.
