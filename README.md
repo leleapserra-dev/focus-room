@@ -9,6 +9,10 @@ Focus Room é uma página web minimalista para criar um ambiente calmo e focado,
 - 🌗 **Tema claro/escuro:** alterna entre dois visuais com um clique.
 - 🌍 **Troca de idioma:** português, inglês e espanhol.
 
+## Midia
+<img width="1912" height="872" alt="image" src="https://github.com/user-attachments/assets/9f415201-1bd6-4ada-9019-1a437e774819" />
+
+
 ## Tecnologias utilizadas
 
 - HTML
